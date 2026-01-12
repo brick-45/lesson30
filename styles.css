@@ -1,0 +1,94 @@
+body{
+    padding: 32px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    width: 268px;
+    height: 100%;
+    padding: 12px;
+    position: relative;
+    bottom: 0px;
+}
+
+@keyframes open-site {
+    0% {
+        transform: translateY(10px);
+        opacity: 0;
+
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.card{
+    animation-name: open-site;
+    animation-duration: 1.2s;
+}
+
+.rabatt{
+    background-color: red;
+    color: #fff;
+    width: 60px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 24px;
+    left: 212px;
+}
+
+@keyframes rabatt-anim {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+    
+}
+
+.rabatt{
+    animation-name: rabatt-anim;
+    animation-duration: 1.2s;
+    animation-iteration-count: infinite;
+}
+
+button{
+    background-color: rgb(32, 32, 255);
+    color: #fff;
+    border: none;
+    transform: translate(0px, 0px);
+}
+
+@keyframes button-anim {
+    0% {
+        transform: translateY(10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+button{
+    animation-name: button-anim;
+    animation-duration: 600ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+button:hover{
+    animation-play-state: paused;
+}
